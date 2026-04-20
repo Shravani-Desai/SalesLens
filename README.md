@@ -31,14 +31,15 @@ and regional revenue patterns.
 - **NumPy & Faker** — synthetic data generation
 
 ## Project Structure
-SalesLens/
-├── data/
-│   ├── raw/          → original CSV files
-│   └── processed/    → cleaned master dataset
-├── notebooks/
-│   └── report.ipynb  → full analysis and report
-├── visuals/          → saved chart images
-└── generate_data.py  → synthetic data generator
+
+    SalesLens/
+    ├── data/
+    │   ├── raw/          → original CSV files
+    │   └── processed/    → cleaned master dataset
+    ├── notebooks/
+    │   └── report.ipynb  → full analysis and report
+    ├── visuals/          → saved chart images
+    └── generate_data.py  → synthetic data generator
 
 ## How to Run
 1. Clone the repository
