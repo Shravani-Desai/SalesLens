@@ -1,0 +1,7 @@
+region_id,region_name,country,population_m
+R01,North,India,220
+R02,South,India,250
+R03,East,India,300
+R04,West,India,180
+R05,Central,India,150
+R06,Northeast,India,120
